@@ -1,10 +1,6 @@
-# Unifying Low-Light Enhancement and Multi-Exposure Fusion via Extreme Illumination Relighting
+# ExIlluRelight
 
 > **Note**: The source code for this work will be open-sourced upon paper acceptance.
-
-This repository is reserved for the official implementation of our paper:  
-**"Unifying Low-Light Enhancement and Multi-Exposure Fusion via Extreme Illumination Relighting"**  
-Submitted to XXX
 
 ---
 
